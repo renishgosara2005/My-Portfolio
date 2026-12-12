@@ -1,0 +1,113 @@
+/* Theme Engine: Blueprint (dark), Drafting Paper (light), High Contrast, + Accent Presets.
+ * Every ink/bg, ink/surface, accent/bg, accent/surface, and accent-ink/accent pair is
+ * verified by tools/verify.mjs against WCAG 2.1 AA (4.5:1 body, 3:1 large).
+ */
+
+/* Default dark theme: Blueprint */
+:root,
+[data-theme="blueprint"] {
+  color-scheme: dark;
+  --bg: #0A1F33;
+  --surface: #0F2942;
+  --surface-alt: #133250;
+  --ink: #E6F4FF;
+  --ink-muted: #A9C9E2;
+  --accent: #00EEFF;
+  --accent-ink: #061829;
+  --annotation: #FFB547;
+  --annotation-ink: #1F1200;
+  --success: #4EE59E;
+  --danger: #FF8A8A;
+  --border: rgba(0, 238, 255, 0.28);
+  --border-strong: rgba(0, 238, 255, 0.62);
+  --grid-line-minor: rgba(0, 238, 255, 0.06);
+  --grid-line-major: rgba(0, 238, 255, 0.14);
+  --shadow-sheet: 0 14px 34px rgba(2, 10, 20, 0.55);
+}
+
+/* Light theme: Drafting Paper */
+/* Note: #0959AB and #B83510 preserve the #0B6BCB / #D1431B hue while passing >=4.5:1 on both #F4EFE4 and #EAE2D3 */
+[data-theme="paper"] {
+  color-scheme: light;
+  --bg: #F4EFE4;
+  --surface: #EAE2D3;
+  --surface-alt: #DFD5C3;
+  --ink: #14213D;
+  --ink-muted: #3A4966;
+  --accent: #0959AB;
+  --accent-ink: #FFFFFF;
+  --annotation: #B83510;
+  --annotation-ink: #FFFFFF;
+  --success: #146B43;
+  --danger: #A61B1B;
+  --border: rgba(20, 33, 61, 0.24);
+  --border-strong: rgba(9, 89, 171, 0.62);
+  --grid-line-minor: rgba(11, 107, 203, 0.07);
+  --grid-line-major: rgba(11, 107, 203, 0.16);
+  --shadow-sheet: 0 10px 26px rgba(20, 33, 61, 0.12);
+}
+
+/* High Contrast theme */
+[data-theme="contrast"] {
+  color-scheme: dark;
+  --bg: #000000;
+  --surface: #0C1117;
+  --surface-alt: #161E29;
+  --ink: #FFFFFF;
+  --ink-muted: #DCE6F2;
+  --accent: #3DF5FF;
+  --accent-ink: #000000;
+  --annotation: #FFD25A;
+  --annotation-ink: #000000;
+  --success: #63F7B0;
+  --danger: #FF9494;
+  --border: rgba(255, 255, 255, 0.45);
+  --border-strong: #FFFFFF;
+  --grid-line-minor: rgba(255, 255, 255, 0.08);
+  --grid-line-major: rgba(255, 255, 255, 0.18);
+  --shadow-sheet: none;
+}
+
+/* Accent overrides per theme so every accent remains WCAG AA compliant */
+[data-theme="blueprint"][data-accent="amber"] {
+  --accent: #FFB547;
+  --accent-ink: #1C1000;
+  --annotation: #00EEFF;
+  --annotation-ink: #061829;
+}
+[data-theme="blueprint"][data-accent="emerald"] {
+  --accent: #4EE59E;
+  --accent-ink: #041D12;
+}
+[data-theme="blueprint"][data-accent="cobalt"] {
+  --accent: #7CC4FF;
+  --accent-ink: #061829;
+}
+
+[data-theme="paper"][data-accent="amber"] {
+  --accent: #A93800;
+  --accent-ink: #FFFFFF;
+  --annotation: #0959AB;
+  --annotation-ink: #FFFFFF;
+}
+[data-theme="paper"][data-accent="emerald"] {
+  --accent: #0F6A42;
+  --accent-ink: #FFFFFF;
+}
+[data-theme="paper"][data-accent="cobalt"] {
+  --accent: #0B4F9C;
+  --accent-ink: #FFFFFF;
+}
+
+[data-theme="contrast"][data-accent="amber"] {
+  --accent: #FFD25A;
+  --accent-ink: #000000;
+}
+[data-theme="contrast"][data-accent="emerald"] {
+  --accent: #63F7B0;
+  --accent-ink: #000000;
+}
+[data-theme="contrast"][data-accent="cobalt"] {
+  --accent: #8FD3FF;
+  --accent-ink: #000000;
+}

@@ -1,0 +1,44 @@
+/* Print stylesheet for one-page CV and sheet printing */
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    background-image: none !important;
+    color: #000000 !important;
+    font-size: 10.5pt;
+    line-height: 1.4;
+  }
+
+  .no-print,
+  .title-block,
+  .theme-popover,
+  .site-footer,
+  dialog,
+  .sw-toast {
+    display: none !important;
+  }
+
+  .cv-sheet {
+    margin: 0;
+    padding: 0;
+    border: none;
+    background: #FFFFFF !important;
+    max-width: 100%;
+  }
+
+  h1, h2, h3, p, li, a {
+    color: #000000 !important;
+  }
+
+  .part-no {
+    color: #333333 !important;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
